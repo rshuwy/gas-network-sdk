@@ -1,0 +1,29 @@
+[package]
+name = "gas-network-sdk"
+version = "0.1.0"
+edition = "2021"
+authors = ["rshuwy"]
+description = "Rust SDK for Gas Network API - gas price prediction and optimization"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/rshuwy/gas-network-sdk"
+keywords = ["gas", "ethereum", "blockchain", "web3", "api"]
+categories = ["api-bindings", "web-programming::http-client"]
+
+[dependencies]
+reqwest = { version = "0.11", features = ["json"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tokio = { version = "1.0", features = ["full"] }
+thiserror = "1.0"
+url = "2.4"
+
+[dev-dependencies]
+tokio-test = "0.4"
+
+[[example]]
+name = "basic_usage"
+path = "examples/basic_usage.rs"
+
+[[example]]
+name = "multi_chain"
+path = "examples/multi_chain.rs"
